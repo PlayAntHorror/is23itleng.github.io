@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ValeraPHP: Адаптивный курс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">ValeraPHP</div>
+
+            <!-- Чекбокс для бургер-меню: скрыт визуально, но доступен с клавиатуры -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+            <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav">
+                <a href="#program">Программа</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#prices">Цены</a>
+                <a href="#" class="btn btn-outline">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Стань востребованным разработчиком за 6 месяцев</h1>
+                <p class="subtitle">Освой Python, JavaScript и современные фреймворки с нуля. Твои навыки — твоя новая зарплата.</p>
+                <div class="cta-group">
+                    <a href="#program" class="btn btn-primary">Смотреть программу</a>
+                    <a href="#prices" class="btn btn-secondary">Узнать стоимость</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <span class="stat-number">120+</span>
+                        <span>часов практики</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">3</span>
+                        <span>проекта в портфолио</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">95%</span>
+                        <span>студентов трудоустроены</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="program" class="program">
+            <div class="container">
+                <h2>Программа курса</h2>
+                <div class="modules">
+                    <div class="module">
+                        <h3>Модуль 1: Основы</h3>
+                        <p>HTML, CSS, базовый JavaScript. Научитесь верстать адаптивные страницы.</p>
+                    </div>
+                    <div class="module">
+                        <h3>Модуль 2: Backend</h3>
+                        <p>Python, базы данных (SQL), создание API. Логика работы серверной части.</p>
+                    </div>
+                    <div class="module">
+                        <h3>Модуль 3: Frontend</h3>
+                        <p>React, Vue или Angular. Создание сложных интерактивных интерфейсов.</p>
+                    </div>
+                    <div class="module">
+                        <h3>Модуль 4: Финал</h3>
+                        <p>Подготовка к собеседованиям, составление резюме и защита дипломного проекта.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2>Отзывы выпускников</h2>
+                <div class="review-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/80?u=1" alt="Аватар Анны" class="avatar" width="40" height="40" loading="lazy">
+                            <div class="review-author">
+                                <strong>Анна, Frontend-разработчик</strong>
+                                <span class="rating" aria-label="Оценка: 5 из 5">★★★★★</span>
+                            </div>
+                        </div>
+                        <p>Пришла с нуля, через 7 месяцев вышла на первую работу. Поддержка менторов — лучшее, что есть на курсе.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/80?u=2" alt="Аватар Дмитрия" class="avatar" width="40" height="40" loading="lazy">
+                            <div class="review-author">
+                                <strong>Дмитрий, Python Developer</strong>
+                                <span class="rating" aria-label="Оценка: 5 из 5">★★★★★</span>
+                            </div>
+                        </div>
+                        <p>Отличная база. Дали не просто теорию, а реальные кейсы из индустрии. Сейчас работаю в финтехе.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <img src="https://i.pravatar.cc/80?u=3" alt="Аватар Елены" class="avatar" width="40" height="40" loading="lazy">
+                            <div class="review-author">
+                                <strong>Елена, Fullstack</strong>
+                                <span class="rating" aria-label="Оценка: 4 из 5">★★★★☆</span>
+                            </div>
+                        </div>
+                        <p>Было сложно, но оно того стоило. Главное — не пропускать дедлайны и делать домашки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="prices" class="prices">
+            <div class="container">
+                <h2>Выберите свой тариф</h2>
+                <p class="subtitle">Доступ к материалам остается у вас навсегда</p>
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3>Базовый</h3>
+                        <div class="price-amount">
+                            <span class="price">19 900</span>
+                            <span class="currency">₽</span>
+                        </div>
+                        <span class="duration">Разовый платеж</span>
+                        <ul class="features">
+                            <li class="yes">Доступ к 4 модулям</li>
+                            <li class="yes">Записи всех вебинаров</li>
+                            <li class="yes">Чат с одногруппниками</li>
+                            <li class="no">Проверка ДЗ ментором</li>
+                            <li class="no">Помощь в трудоустройстве</li>
+                            <li class="no">Сертификат</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Выбрать</a>
+                    </div>
+                    <div class="price-card featured">
+                        <span class="badge">Популярный</span>
+                        <h3>Оптимальный</h3>
+                        <div class="price-amount">
+                            <span class="price">39 900</span>
+                            <span class="currency">₽</span>
+                        </div>
+                        <span class="duration">Разовый платеж</span>
+                        <ul class="features">
+                            <li class="yes">Доступ к 4 модулям</li>
+                            <li class="yes">Записи всех вебинаров</li>
+                            <li class="yes">Чат с одногруппниками</li>
+                            <li class="yes">Проверка ДЗ ментором</li>
+                            <li class="yes">Помощь в трудоустройстве</li>
+                            <li class="yes">Сертификат</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Выбрать</a>
+                    </div>
+                    <div class="price-card">
+                        <h3>Индивидуальный</h3>
+                        <div class="price-amount">
+                            <span class="price">99 000</span>
+                            <span class="currency">₽</span>
+                        </div>
+                        <span class="duration">Разовый платеж</span>
+                        <ul class="features">
+                            <li class="yes">Всё из тарифа «Оптимальный»</li>
+                            <li class="yes">Личный ментор 24/7</li>
+                            <li class="yes">Разбор вашего резюме</li>
+                            <li class="yes">Подготовка к 5 собеседованиям</li>
+                            <li class="yes">Гарантия возврата средств</li>
+                            <li class="yes">Сертификат</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Связаться</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ValeraPHP. Все права защищены.</p>
+            <a href="mailto:info@valeraphp.su">info@valeraphp.su</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
